@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roister - Fast Food Restaurant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700;800&family=Nothing+You+Could+Do&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <a href="#" class="logo">
+                <span class="logo-icon">🍗</span>
+                <span class="logo-text">Roister</span>
+            </a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#menu" class="nav-link">Menu</a></li>
+                    <li><a href="#chefs" class="nav-link">Chefs</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button class="cart-btn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </button>
+                <button class="order-btn">Order Now</button>
+            </div>
+            <button class="mobile-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-bg-elements">
+            <div class="floating-leaf leaf-1"></div>
+            <div class="floating-leaf leaf-2"></div>
+            <div class="floating-leaf leaf-3"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <p class="hero-subtitle cursive">Delicious Food</p>
+                <h1 class="hero-title">Hot Spicy Chiken<br>Choose & Taste</h1>
+                <p class="hero-desc">Experience the perfect blend of crispy texture and bold spices in every bite. Our signature chicken is prepared fresh daily.</p>
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn btn-primary">View Menu</a>
+                    <a href="#" class="btn btn-outline">
+                        <i class="fas fa-play"></i>
+                        Watch Video
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-plate">
+                    <img src="https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?w=600&h=600&fit=crop" alt="Spicy Chicken">
+                </div>
+                <div class="hero-badge">
+                    <span class="cursive">Today's</span>
+                    <span class="badge-text">Special</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="quality-section">
+        <div class="container">
+            <div class="quality-grid">
+                <div class="quality-card quality-main">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600&h=400&fit=crop" alt="Restaurant Interior">
+                    <div class="quality-overlay">
+                        <span class="cursive">Fine Dining</span>
+                    </div>
+                </div>
+                <div class="quality-content">
+                    <p class="section-subtitle cursive">About Us</p>
+                    <h2 class="section-title">Where Quality Meet<br><span class="highlight">Excellent</span> Service.</h2>
+                    <p class="quality-text">We believe in serving not just food, but an experience. Our commitment to quality ingredients and exceptional service has made us the preferred choice for food lovers.</p>
+                    <a href="#" class="btn btn-primary">Learn More</a>
+                </div>
+                <div class="quality-card quality-sushi">
+                    <img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=400&h=300&fit=crop" alt="Sushi Platter">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="promo-section">
+        <div class="container">
+            <div class="promo-grid">
+                <div class="promo-card">
+                    <div class="promo-content">
+                        <h3>Make Your First Order<br>And Get <span class="highlight">45% Off</span></h3>
+                        <p>Limited time offer for new customers</p>
+                        <a href="#" class="btn btn-primary">Order Now</a>
+                    </div>
+                    <div class="promo-image">
+                        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=400&h=300&fit=crop" alt="Grilled Steak">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-subtitle cursive">Our Menu</p>
+                <h2 class="section-title">Our Best Seller Dishes</h2>
+                <p class="section-desc">Discover our most loved dishes that keep customers coming back for more</p>
+            </div>
+            <div class="menu-grid">
+                <div class="menu-item" data-category="chicken">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?w=400&h=300&fit=crop" alt="Spicy Chicken">
+                        <div class="menu-badge">Hot</div>
+                        <button class="add-to-cart" data-price="25"><i class="fas fa-plus"></i></button>
+                    </div>
+                    <div class="menu-info">
+                        <div class="menu-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <h4>Spicy Fried Chicken</h4>
+                        <p class="menu-price">$25<span>.00</span></p>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="burger">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400&h=300&fit=crop" alt="Cheese Burger">
+                        <div class="menu-badge new">New</div>
+                        <button class="add-to-cart" data-price="18"><i class="fas fa-plus"></i></button>
+                    </div>
+                    <div class="menu-info">
+                        <div class="menu-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h4>Classic Cheese Burger</h4>
+                        <p class="menu-price">$18<span>.00</span></p>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="pizza">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400&h=300&fit=crop" alt="Italian Pizza">
+                        <button class="add-to-cart" data-price="22"><i class="fas fa-plus"></i></button>
+                    </div>
+                    <div class="menu-info">
+                        <div class="menu-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <h4>Italian Supreme Pizza</h4>
+                        <p class="menu-price">$22<span>.00</span></p>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="steak">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=400&h=300&fit=crop" alt="Grilled Steak">
+                        <div class="menu-badge">Best</div>
+                        <button class="add-to-cart" data-price="35"><i class="fas fa-plus"></i></button>
+                    </div>
+                    <div class="menu-info">
+                        <div class="menu-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h4>Premium Grilled Steak</h4>
+                        <p class="menu-price">$35<span>.00</span></p>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="pasta">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?w=400&h=300&fit=crop" alt="Pasta">
+                        <button class="add-to-cart" data-price="16"><i class="fas fa-plus"></i></button>
+                    </div>
+                    <div class="menu-info">
+                        <div class="menu-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                        <h4>Creamy Italian Pasta</h4>
+                        <p class="menu-price">$16<span>.00</span></p>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="seafood">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=400&h=300&fit=crop" alt="Sushi">
+                        <div class="menu-badge new">New</div>
+                        <button class="add-to-cart" data-price="28"><i class="fas fa-plus"></i></button>
+                    </div>
+                    <div class="menu-info">
+                        <div class="menu-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <h4>Fresh Sushi Platter</h4>
+                        <p class="menu-price">$28<span>.00</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="restaurant-section">
+        <div class="container">
+            <div class="restaurant-grid">
+                <div class="restaurant-card main-card">
+                    <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=600&h=400&fit=crop" alt="Restaurant Interior">
+                    <div class="restaurant-overlay">
+                        <span class="cursive">Join Our</span>
+                        <h3>Restaurant</h3>
+                    </div>
+                </div>
+                <div class="restaurant-card quote-card">
+                    <div class="quote-content">
+                        <p>YOU ARE ONE<br>STEP FROM<br>LIFE</p>
+                    </div>
+                </div>
+                <div class="restaurant-card food-card">
+                    <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400&h=300&fit=crop" alt="Delicious Food">
+                    <div class="restaurant-overlay small">
+                        <span class="cursive">Delicious Food</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="chefs" class="chefs-section">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-subtitle cursive">Our Team</p>
+                <h2 class="section-title">Exclusive & Master Chefs</h2>
+            </div>
+            <div class="chefs-grid">
+                <div class="chef-card">
+                    <div class="chef-image">
+                        <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=400&h=500&fit=crop" alt="Chef 1">
+                        <div class="chef-social">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                    <div class="chef-info">
+                        <span class="cursive">Master Chef</span>
+                        <h4>James R. Chen</h4>
+                    </div>
+                </div>
+                <div class="chef-card featured">
+                    <div class="chef-image">
+                        <img src="https://images.unsplash.com/photo-1583394293214-28ez082ba03?w=400&h=500&fit=crop" alt="Chef 2">
+                        <div class="chef-social">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                    <div class="chef-info">
+                        <span class="cursive">Head Chef</span>
+                        <h4>Maria S. Lopez</h4>
+                    </div>
+                </div>
+                <div class="chef-card">
+                    <div class="chef-image">
+                        <img src="https://images.unsplash.com/photo-1581299894007-aaa50297cf16?w=400&h=500&fit=crop" alt="Chef 3">
+                        <div class="chef-social">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                    <div class="chef-info">
+                        <span class="cursive">Pastry Chef</span>
+                        <h4>Alex K. Turner</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq-section">
+        <div class="container">
+            <div class="faq-grid">
+                <div class="faq-content">
+                    <p class="section-subtitle cursive">FAQ's</p>
+                    <h2 class="section-title">Frequently Asked<br>Questions</h2>
+                    <div class="faq-list">
+                        <div class="faq-item active">
+                            <div class="faq-question">
+                                <h4>What are your operating hours?</h4>
+                                <span class="faq-icon"><i class="fas fa-plus"></i></span>
+                            </div>
+                            <div class="faq-answer">
+                                <p>We are open Monday to Sunday from 10:00 AM to 11:00 PM. On weekends, we extend our hours until midnight to serve you better.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h4>Do you offer delivery services?</h4>
+                                <span class="faq-icon"><i class="fas fa-plus"></i></span>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Yes! We offer delivery within a 10-mile radius. You can order through our website or mobile app for convenient home delivery.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h4>Can I make a reservation online?</h4>
+                                <span class="faq-icon"><i class="fas fa-plus"></i></span>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Absolutely! You can make reservations through our website or by calling us directly. We recommend booking at least 24 hours in advance for large groups.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h4>Do you cater for special dietary needs?</h4>
+                                <span class="faq-icon"><i class="fas fa-plus"></i></span>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Yes, we offer vegetarian, vegan, and gluten-free options. Please inform our staff about any allergies or dietary requirements when ordering.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-images">
+                    <div class="faq-image-1">
+                        <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=400&h=300&fit=crop" alt="Food">
+                        <div class="image-label">
+                            <span class="cursive">It's our Best</span>
+                        </div>
+                    </div>
+                    <div class="faq-image-2">
+                        <img src="https://images.unsplash.com/photo-1606755962773-d324e0a13086?w=300&h=400&fit=crop" alt="Fried Chicken">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="marquee-section">
+        <div class="marquee">
+            <div class="marquee-content">
+                <span>FRESH_PIZZA</span>
+                <span>ITALIAN_PASTA</span>
+                <span>GRILLED_BURGER</span>
+                <span>SPICY_CHICKEN</span>
+                <span>SUSHI_ROLLS</span>
+                <span>FRESH_PIZZA</span>
+                <span>ITALIAN_PASTA</span>
+                <span>GRILLED_BURGER</span>
+                <span>SPICY_CHICKEN</span>
+                <span>SUSHI_ROLLS</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="chefs-alt-section">
+        <div class="container">
+            <div class="chefs-alt-grid">
+                <div class="chefs-alt-content">
+                    <p class="section-subtitle cursive">Our Expertise</p>
+                    <h2 class="section-title">Exclusive & Master Chefs</h2>
+                    <p class="chefs-desc">Chef is the moment to try to plant the flag that to celebrate the work of women in the industry, and there are plenty of women that we work with who could fit this bill.</p>
+                    <div class="chef-stats">
+                        <div class="stat">
+                            <span class="stat-number">25+</span>
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">150+</span>
+                            <span class="stat-label">Menu Items</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="chefs-alt-images">
+                    <div class="chef-alt-img main">
+                        <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=500&h=600&fit=crop" alt="Chef Cooking">
+                    </div>
+                    <div class="chef-alt-img secondary">
+                        <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=300&h=400&fit=crop" alt="Chef Preparing">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-subtitle cursive">Our Gallery</p>
+                <h2 class="section-title">Photo Gallery</h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item large">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600&h=400&fit=crop" alt="Restaurant">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=400&h=300&fit=crop" alt="Dining">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=400&h=300&fit=crop" alt="Food">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400&h=300&fit=crop" alt="Pizza">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=400&h=300&fit=crop" alt="Salad">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-grid">
+                <div class="newsletter-content">
+                    <p class="section-subtitle cursive">Newsletter</p>
+                    <h2 class="section-title">Get Every Single<br>Updates</h2>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Enter your email address">
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                </div>
+                <div class="newsletter-images">
+                    <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400&h=300&fit=crop" alt="Food Platter">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="app-section">
+        <div class="container">
+            <div class="app-content">
+                <div class="app-text">
+                    <h2>We're Now Available On<br>Store Download Our Apps</h2>
+                    <div class="app-buttons">
+                        <a href="#" class="app-btn">
+                            <i class="fab fa-apple"></i>
+                            <div>
+                                <span>Download on the</span>
+                                <strong>App Store</strong>
+                            </div>
+                        </a>
+                        <a href="#" class="app-btn">
+                            <i class="fab fa-google-play"></i>
+                            <div>
+                                <span>Get it on</span>
+                                <strong>Google Play</strong>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="app-image">
+                    <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400&h=400&fit=crop" alt="Food Bowl">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-icon">🍗</span>
+                        <span class="logo-text">Roister</span>
+                    </a>
+                    <p>Experience the best fast food with premium quality ingredients and exceptional service.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#chefs">Our Chefs</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Food Street, City, Country</li>
+                        <li><i class="fas fa-phone"></i> +1 234 567 8900</li>
+                        <li><i class="fas fa-envelope"></i> info@roister.com</li>
+                        <li><i class="fas fa-clock"></i> Mon - Sun: 10AM - 11PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Roister. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
